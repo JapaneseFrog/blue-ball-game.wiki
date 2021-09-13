@@ -1,0 +1,1 @@
+You are obviously not smart enough for the game... you cannot play
